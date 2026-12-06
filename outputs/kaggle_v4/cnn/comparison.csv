@@ -1,0 +1,2 @@
+run,filters,dropout,l2,augment,epochs_run,best_epoch,train_loss,train_error,train_balanced_error,train_false_negative_rate,train_false_positive_rate,cv_loss,cv_error,cv_balanced_error,cv_false_negative_rate,cv_false_positive_rate,hit_epoch_limit,verdict
+baseline,"(32, 64, 128, 128)",0.0,0.0,False,37,29,0.08922137510848252,0.040736196319018404,0.032210631011105106,0.050858875042101716,0.013562386980108499,0.15082282451428738,0.05154639175257732,0.0539938269962483,0.04866562009419152,0.059322033898305086,False,neither: within target and gap

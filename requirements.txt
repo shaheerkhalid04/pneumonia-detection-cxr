@@ -1,0 +1,13 @@
+# Kaggle notebooks already ship these; do not reinstall TensorFlow there.
+# Local smoke tests and Stage 6 used Python 3.12 and the versions in the comments.
+# Training ran on Kaggle with Python 3.13, TensorFlow 2.21.0 and Keras 3.13.2.
+tensorflow>=2.17,<2.21   # 2.19.0
+numpy>=1.26,<2.3         # 2.1.3
+pandas>=2.2,<3           # 2.3.3
+scikit-learn>=1.5        # 1.9.1
+scipy>=1.13              # 1.18.1
+matplotlib>=3.8          # 3.10.6
+pillow>=10               # 11.2.1
+nbformat>=5.10           # 5.11.1
+nbclient>=0.10           # 0.11.0
+ipykernel>=6.29          # 7.4.0

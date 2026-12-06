@@ -1,0 +1,79 @@
+{
+  "quick_run": false,
+  "train_images": 4075,
+  "cv_images": 873,
+  "settings": {
+    "epochs": 60,
+    "patience": 8,
+    "batch_size": 32,
+    "learning_rate": 0.001
+  },
+  "selected": "baseline",
+  "selected_config": {
+    "filters": [
+      32,
+      64,
+      128,
+      128
+    ],
+    "dropout": 0.0,
+    "l2": 0.0,
+    "augment": false
+  },
+  "before": {
+    "epochs_run": 37,
+    "best_epoch": 29,
+    "train_loss": 0.08922137510848252,
+    "train_error": 0.040736196319018404,
+    "train_balanced_error": 0.032210631011105106,
+    "train_false_negative_rate": 0.050858875042101716,
+    "train_false_positive_rate": 0.013562386980108499,
+    "cv_loss": 0.15082282451428738,
+    "cv_error": 0.05154639175257732,
+    "cv_balanced_error": 0.0539938269962483,
+    "cv_false_negative_rate": 0.04866562009419152,
+    "cv_false_positive_rate": 0.059322033898305086,
+    "hit_epoch_limit": false,
+    "diagnosis": {
+      "train_balanced_error": 0.0322,
+      "cv_balanced_error": 0.054,
+      "gap": 0.0218,
+      "high_bias": false,
+      "high_variance": false,
+      "verdict": "neither: within target and gap"
+    }
+  },
+  "after": {
+    "epochs_run": 37,
+    "best_epoch": 29,
+    "train_loss": 0.08922137510848252,
+    "train_error": 0.040736196319018404,
+    "train_balanced_error": 0.032210631011105106,
+    "train_false_negative_rate": 0.050858875042101716,
+    "train_false_positive_rate": 0.013562386980108499,
+    "cv_loss": 0.15082282451428738,
+    "cv_error": 0.05154639175257732,
+    "cv_balanced_error": 0.0539938269962483,
+    "cv_false_negative_rate": 0.04866562009419152,
+    "cv_false_positive_rate": 0.059322033898305086,
+    "hit_epoch_limit": false,
+    "diagnosis": {
+      "train_balanced_error": 0.0322,
+      "cv_balanced_error": 0.054,
+      "gap": 0.0218,
+      "high_bias": false,
+      "high_variance": false,
+      "verdict": "neither: within target and gap"
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "numpy": "2.1.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

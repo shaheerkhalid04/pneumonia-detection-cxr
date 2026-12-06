@@ -1,0 +1,7 @@
+model,subtype,images,missed,recall
+Logistic regression,bacteria,422,3,0.9928909952606635
+Logistic regression,virus,217,10,0.9539170506912442
+Small CNN,bacteria,422,5,0.9881516587677726
+Small CNN,virus,217,8,0.9631336405529954
+DenseNet121,bacteria,422,4,0.990521327014218
+DenseNet121,virus,217,8,0.9631336405529954

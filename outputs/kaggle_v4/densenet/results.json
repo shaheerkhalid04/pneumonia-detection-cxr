@@ -1,0 +1,92 @@
+{
+  "quick_run": false,
+  "weights": "imagenet",
+  "train_images": 4075,
+  "cv_images": 873,
+  "settings": {
+    "head": {
+      "epochs": 30,
+      "patience": 5,
+      "learning_rate": 0.001
+    },
+    "fine_tune": {
+      "epochs": 30,
+      "patience": 6,
+      "learning_rate": 1e-05
+    },
+    "batch_size": 32
+  },
+  "selected": "baseline",
+  "selected_config": {
+    "unfrozen": [
+      "conv5_"
+    ],
+    "dropout": 0.0,
+    "l2": 0.0,
+    "augment": false
+  },
+  "before": {
+    "head_epochs": 30,
+    "fine_tune_epochs": 18,
+    "best_epoch": 42,
+    "train_loss": 0.02140316763527659,
+    "train_error": 0.006134969325153374,
+    "train_balanced_error": 0.0044938444700117,
+    "train_false_negative_rate": 0.008083529808016167,
+    "train_false_positive_rate": 0.0009041591320072332,
+    "cv_loss": 0.08086279099028863,
+    "cv_error": 0.032073310423825885,
+    "cv_balanced_error": 0.029980310246654072,
+    "cv_false_negative_rate": 0.03453689167974882,
+    "cv_false_positive_rate": 0.025423728813559324,
+    "head_only_train_balanced_error": 0.03882341763015902,
+    "head_only_cv_balanced_error": 0.04206689194582657,
+    "head_only_cv_loss": 0.11873025689188486,
+    "hit_epoch_limit": false,
+    "diagnosis": {
+      "train_balanced_error": 0.0045,
+      "cv_balanced_error": 0.03,
+      "gap": 0.0255,
+      "high_bias": false,
+      "high_variance": false,
+      "verdict": "neither: within target and gap"
+    }
+  },
+  "after": {
+    "head_epochs": 30,
+    "fine_tune_epochs": 18,
+    "best_epoch": 42,
+    "train_loss": 0.02140316763527659,
+    "train_error": 0.006134969325153374,
+    "train_balanced_error": 0.0044938444700117,
+    "train_false_negative_rate": 0.008083529808016167,
+    "train_false_positive_rate": 0.0009041591320072332,
+    "cv_loss": 0.08086279099028863,
+    "cv_error": 0.032073310423825885,
+    "cv_balanced_error": 0.029980310246654072,
+    "cv_false_negative_rate": 0.03453689167974882,
+    "cv_false_positive_rate": 0.025423728813559324,
+    "head_only_train_balanced_error": 0.03882341763015902,
+    "head_only_cv_balanced_error": 0.04206689194582657,
+    "head_only_cv_loss": 0.11873025689188486,
+    "hit_epoch_limit": false,
+    "diagnosis": {
+      "train_balanced_error": 0.0045,
+      "cv_balanced_error": 0.03,
+      "gap": 0.0255,
+      "high_bias": false,
+      "high_variance": false,
+      "verdict": "neither: within target and gap"
+    }
+  },
+  "environment": {
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "numpy": "2.1.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

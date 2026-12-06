@@ -1,0 +1,67 @@
+{
+  "quick_run": false,
+  "evaluated_on": "test",
+  "rule": "highest threshold with CV recall >= 98%",
+  "images": 876,
+  "pneumonia_images": 639,
+  "thresholds": {
+    "logreg": 0.091029591858387,
+    "cnn": 0.23253366351127625,
+    "densenet": 0.17673036456108093
+  },
+  "comparison": [
+    {
+      "model": "Logistic regression",
+      "threshold": 0.091029591858387,
+      "precision": 0.9301634472511144,
+      "recall": 0.9796557120500783,
+      "f1": 0.9542682926829268,
+      "specificity": 0.8016877637130801,
+      "accuracy": 0.9315068493150684,
+      "tn": 190,
+      "fp": 47,
+      "fn": 13,
+      "tp": 626
+    },
+    {
+      "model": "Small CNN",
+      "threshold": 0.23253366351127625,
+      "precision": 0.9557251908396946,
+      "recall": 0.9796557120500783,
+      "f1": 0.9675425038639877,
+      "specificity": 0.8776371308016878,
+      "accuracy": 0.952054794520548,
+      "tn": 208,
+      "fp": 29,
+      "fn": 13,
+      "tp": 626
+    },
+    {
+      "model": "DenseNet121",
+      "threshold": 0.17673036456108093,
+      "precision": 0.9646153846153847,
+      "recall": 0.9812206572769953,
+      "f1": 0.9728471683475562,
+      "specificity": 0.9029535864978903,
+      "accuracy": 0.9600456621004566,
+      "tn": 214,
+      "fp": 23,
+      "fn": 12,
+      "tp": 627
+    }
+  ],
+  "wrong_in_all_models": {
+    "missed_pneumonia": 2,
+    "false_alarms": 14
+  },
+  "environment": {
+    "python": "3.13.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.13.2",
+    "numpy": "2.1.3",
+    "gpus": [
+      "Tesla T4",
+      "Tesla T4"
+    ]
+  }
+}

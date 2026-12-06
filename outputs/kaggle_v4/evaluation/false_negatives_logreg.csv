@@ -1,0 +1,14 @@
+path,subtype,p
+train/PNEUMONIA/person1287_virus_2210.jpeg,virus,0.004093867
+train/PNEUMONIA/person833_virus_1469.jpeg,virus,0.004495082
+train/PNEUMONIA/person1366_bacteria_3490.jpeg,bacteria,0.00862877
+train/PNEUMONIA/person1357_virus_2338.jpeg,virus,0.012712506
+train/PNEUMONIA/person86_virus_159.jpeg,virus,0.02188707
+train/PNEUMONIA/person1292_virus_2218.jpeg,virus,0.030906754
+train/PNEUMONIA/person597_virus_1150.jpeg,virus,0.035671834
+train/PNEUMONIA/person1905_bacteria_4801.jpeg,bacteria,0.043422617
+train/PNEUMONIA/person1604_virus_2782.jpeg,virus,0.058660813
+train/PNEUMONIA/person1509_virus_2621.jpeg,virus,0.06718491
+train/PNEUMONIA/person1556_virus_2699.jpeg,virus,0.07247234
+train/PNEUMONIA/person535_bacteria_2255.jpeg,bacteria,0.07537583
+test/PNEUMONIA/person14_virus_44.jpeg,virus,0.07866553

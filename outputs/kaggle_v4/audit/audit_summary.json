@@ -1,0 +1,163 @@
+{
+  "images_found": 5856,
+  "images_by_original_folder": {
+    "test/NORMAL": 234,
+    "test/PNEUMONIA": 390,
+    "train/NORMAL": 1341,
+    "train/PNEUMONIA": 3875,
+    "val/NORMAL": 8,
+    "val/PNEUMONIA": 8
+  },
+  "images_kept": 5824,
+  "kept_by_label": {
+    "PNEUMONIA": 4245,
+    "NORMAL": 1579
+  },
+  "dropped_by_reason": {
+    "exact duplicate": 32
+  },
+  "duplicate_pairs_by_kind": {
+    "review_only": 215,
+    "exact": 34
+  },
+  "exact_or_near_pairs_across_different_ids": 1,
+  "exact_or_near_pairs_with_conflicting_labels": 0,
+  "groups": 3117,
+  "largest_group_images": 31,
+  "groups_with_mixed_labels": 0,
+  "median_image_size_by_label": {
+    "NORMAL": {
+      "width": 1654.0,
+      "height": 1323.0,
+      "aspect": 1.235
+    },
+    "PNEUMONIA": {
+      "width": 1160.0,
+      "height": 768.0,
+      "aspect": 1.49
+    }
+  },
+  "id_reliability": {
+    "IM": {
+      "images": 666,
+      "unique_ids": 583,
+      "max_images_per_id": 4,
+      "ids_with_one_image": 539,
+      "ids_in_more_than_one_original_folder": 0,
+      "ids_with_more_than_one_label": 0,
+      "example_files": [
+        "train/NORMAL/IM-0115-0001.jpeg",
+        "train/NORMAL/IM-0117-0001.jpeg",
+        "train/NORMAL/IM-0119-0001.jpeg"
+      ]
+    },
+    "NORMAL2-IM": {
+      "images": 917,
+      "unique_ids": 861,
+      "max_images_per_id": 3,
+      "ids_with_one_image": 830,
+      "ids_in_more_than_one_original_folder": 0,
+      "ids_with_more_than_one_label": 0,
+      "example_files": [
+        "train/NORMAL/NORMAL2-IM-0383-0001.jpeg",
+        "train/NORMAL/NORMAL2-IM-0384-0001.jpeg",
+        "train/NORMAL/NORMAL2-IM-0385-0001.jpeg"
+      ]
+    },
+    "person": {
+      "images": 4273,
+      "unique_ids": 1674,
+      "max_images_per_id": 31,
+      "ids_with_one_image": 564,
+      "ids_in_more_than_one_original_folder": 170,
+      "ids_with_more_than_one_label": 0,
+      "example_files": [
+        "train/PNEUMONIA/person1000_bacteria_2931.jpeg",
+        "train/PNEUMONIA/person1000_virus_1681.jpeg",
+        "train/PNEUMONIA/person1001_bacteria_2932.jpeg"
+      ],
+      "ids_with_both_bacteria_and_virus": 979,
+      "unique_id_and_subtype_combinations": 2653,
+      "id_and_subtype_in_more_than_one_original_folder": 0,
+      "rank_correlation_id_vs_image_serial_by_subtype": {
+        "bacteria": 1.0,
+        "virus": 1.0
+      },
+      "id_number_range_by_original_folder": {
+        "test": [
+          1,
+          1685
+        ],
+        "train": [
+          1,
+          1945
+        ],
+        "val": [
+          1946,
+          1954
+        ]
+      }
+    },
+    "numbers_used_by_both_IM_and_NORMAL2": 328,
+    "files_whose_pattern_contradicts_folder_label": [],
+    "unrecognised_filenames": []
+  },
+  "auc_of_image_size_alone": {
+    "width": 0.111,
+    "height": 0.085,
+    "aspect_ratio": 0.841
+  },
+  "thresholds": {
+    "candidate_max_hamming": 4,
+    "candidate_min_corr": 0.98,
+    "confirm_max_hamming": 8,
+    "confirm_min_corr": 0.99
+  },
+  "id_similarity": {
+    "person, different numbers": {
+      "pairs": 9119885,
+      "median_correlation": 0.713,
+      "share_above_0.9": 0.0068
+    },
+    "person, same number and same subtype": {
+      "pairs": 4557,
+      "median_correlation": 0.757,
+      "share_above_0.9": 0.032
+    },
+    "person, same number but different subtype": {
+      "pairs": 2686,
+      "median_correlation": 0.716,
+      "share_above_0.9": 0.006
+    },
+    "IM, different numbers": {
+      "pairs": 221320,
+      "median_correlation": 0.746,
+      "share_above_0.9": 0.0125
+    },
+    "IM, same number": {
+      "pairs": 125,
+      "median_correlation": 0.783,
+      "share_above_0.9": 0.04
+    },
+    "NORMAL2-IM, different numbers": {
+      "pairs": 419905,
+      "median_correlation": 0.736,
+      "share_above_0.9": 0.0086
+    },
+    "NORMAL2-IM, same number": {
+      "pairs": 81,
+      "median_correlation": 0.774,
+      "share_above_0.9": 0.0617
+    },
+    "IM vs NORMAL2-IM, different numbers": {
+      "pairs": 610318,
+      "median_correlation": 0.739,
+      "share_above_0.9": 0.0095
+    },
+    "IM vs NORMAL2-IM, same number": {
+      "pairs": 404,
+      "median_correlation": 0.741,
+      "share_above_0.9": 0.0124
+    }
+  }
+}
