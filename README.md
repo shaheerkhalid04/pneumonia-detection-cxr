@@ -1,7 +1,11 @@
 # Pneumonia Detection from Pediatric Chest X-Rays
 
+[![Open results in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shaheerkhalid04/pneumonia-detection-cxr/blob/main/results.ipynb)
+
 Classifies pediatric chest X-rays as NORMAL or PNEUMONIA with three models:
 logistic regression, a small CNN from scratch and a fine-tuned DenseNet121.
+
+The Colab badge opens `results.ipynb`, which only displays the saved results (no GPU or dataset needed). The full retrain in `run_all.ipynb` took about 2 h 51 min on Kaggle (2x Tesla T4) and is not meant for a one-hour Colab session.
 
 Authors: Shaheer Khalid (271123226), Rameen Zafar (271122609)
 
