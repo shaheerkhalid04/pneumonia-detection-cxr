@@ -7,7 +7,7 @@ logistic regression, a small CNN from scratch and a fine-tuned DenseNet121.
 
 The Colab badge opens `results.ipynb`, which only displays the saved results (no GPU or dataset needed). The full retrain in `run_all.ipynb` took about 2 h 51 min on Kaggle (2x Tesla T4) and is not meant for a one-hour Colab session.
 
-Authors: Shaheer Khalid (271123226), Rameen Zafar (271122609)
+Authors: Shaheer Khalid (271123226), [@shaheerkhalid04](https://github.com/shaheerkhalid04) and Rameen Zafar (271122609), [@Rameen-271122609](https://github.com/Rameen-271122609)
 
 ## Headline results (test set, thresholds chosen on CV)
 
